@@ -40,3 +40,8 @@ Alterar a resolução global ou DPI pode exigir ADB ou permissões especiais; o 
 6. Ferramentas de resolução com confirmação e restauração.
 
 Este repositório ainda é uma base inicial, não um mapeador universal completo.
+
+
+## Build status
+
+A compilação Android foi validada com sucesso no GitHub Actions. A versão `v0.1.0` é uma prévia técnica: a interface e a base Android estão presentes, mas o editor completo de HUD, o mapeamento global de teclas e a resolução personalizada ainda estão em desenvolvimento.
