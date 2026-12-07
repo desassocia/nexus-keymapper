@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nexus Keymapper</string>
+    <string name="accessibility_description">Permite que o Nexus Keymapper execute gestos configurados pelo usuário quando o serviço estiver ativado.</string>
+</resources>
